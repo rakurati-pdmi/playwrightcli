@@ -1,0 +1,234 @@
+- generic [ref=e1]:
+  - region "Quick Accessibility Options":
+    - button "Skip to main content" [ref=e206] [cursor=pointer]:
+      - generic [ref=e207]:
+        - img [ref=e209]
+        - generic [ref=e213]: Skip to main content
+      - img [ref=e215]
+    - button "Enable accessibility for low vision" [ref=e220] [cursor=pointer]:
+      - generic [ref=e221]:
+        - img [ref=e223]
+        - generic [ref=e230]: Enable accessibility for low vision
+      - img [ref=e232]
+    - button "Open the accessibility menu" [ref=e237] [cursor=pointer]:
+      - generic [ref=e238]:
+        - img [ref=e240]
+        - generic [ref=e242]: Open the accessibility menu
+      - img [ref=e244]
+  - generic "Accessibility Menu":
+    - button "Accessibility Menu" [ref=e250] [cursor=pointer]
+  - dialog "This website uses cookies" [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e5]:
+        - img "logo" [ref=e7]
+        - link "Cookiebot by Usercentrics - opens in a new window" [ref=e8] [cursor=pointer]:
+          - /url: https://www.cookiebot.com/en/what-is-behind-powered-by-cookiebot/?utm_source=banner_cb&utm_medium=referral&utm_content=v2
+          - img [ref=e9]
+      - tabpanel "Consent" [ref=e36]:
+        - generic [ref=e38]:
+          - heading "This website uses cookies" [level=2] [ref=e39]
+          - generic [ref=e40]: We use cookies to personalise content and ads, to provide social media features and to analyse our traffic. We also share information about your use of our site with our social media, advertising and analytics partners who may combine it with other information that you’ve provided to them or that they’ve collected from your use of their services.
+        - link "Show details" [ref=e43] [cursor=pointer]:
+          - /url: "#"
+      - generic [ref=e47]:
+        - button "Allow all" [ref=e48] [cursor=pointer]
+        - button "Deny" [ref=e49] [cursor=pointer]
+      - button "Close banner" [ref=e50] [cursor=pointer]:
+        - img [ref=e51]
+  - generic [ref=e53]:
+    - banner [ref=e54]:
+      - generic [ref=e56]:
+        - generic [ref=e57]:
+          - generic:
+            - link " LinkedIn" [ref=e58] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/pharmacy-data-management-inc--pdmi-
+              - generic [ref=e59]: 
+              - generic [ref=e60]: LinkedIn
+            - link " Facebook" [ref=e61] [cursor=pointer]:
+              - /url: https://www.facebook.com/PharmacyDataManagementInc
+              - generic [ref=e62]: 
+              - generic [ref=e63]: Facebook
+            - list [ref=e64]:
+              - listitem [ref=e65]:
+                - link "Sign In" [ref=e66] [cursor=pointer]:
+                  - /url: https://clientresources.pdmi.com/login.aspx?ReturnUrl=%2fdefault.aspx&_ga=2.236303745.1052755649.1606254858-1605218068.1592833504
+              - listitem [ref=e67]:
+                - link "Network Pharmacy Support" [ref=e68] [cursor=pointer]:
+                  - /url: /resources/network-pharmacy-support
+        - button " Search" [ref=e69] [cursor=pointer]:
+          - generic [ref=e70]: 
+          - generic [ref=e71]: Search
+      - navigation "Main" [ref=e74]:
+        - link "PDMI. Innovative Ideas. Better Lives. - home" [ref=e76] [cursor=pointer]:
+          - /url: /
+          - img "PDMI. Innovative Ideas. Better Lives. - home" [ref=e77]
+        - list [ref=e79]:
+          - listitem [ref=e80]:
+            - link "Primary Services " [ref=e253] [cursor=pointer]:
+              - /url: /primary-services
+              - text: Primary Services
+              - generic [ref=e254]: 
+          - listitem [ref=e82]:
+            - link "340B " [ref=e255] [cursor=pointer]:
+              - /url: /340b
+              - text: 340B
+              - generic [ref=e256]: 
+          - listitem [ref=e84]:
+            - link "Industry Solutions " [ref=e257] [cursor=pointer]:
+              - /url: /industry-solutions
+              - text: Industry Solutions
+              - generic [ref=e258]: 
+          - listitem [ref=e86]:
+            - link "About PDMI " [ref=e259] [cursor=pointer]:
+              - /url: /about-pdmi
+              - text: About PDMI
+              - generic [ref=e260]: 
+          - listitem [ref=e88]:
+            - link "Resources " [ref=e261] [cursor=pointer]:
+              - /url: /resources
+              - text: Resources
+              - generic [ref=e262]: 
+            - text: +
+          - listitem [ref=e90]:
+            - link "Contact Us" [ref=e91] [cursor=pointer]:
+              - /url: /contact-us
+    - complementary
+    - main [ref=e92]:
+      - generic [ref=e95]:
+        - heading "Who We Are" [level=1] [ref=e96]: Who We Are
+        - paragraph:
+          - strong
+        - generic [ref=e98]:
+          - strong [ref=e101]:
+            - img "Doug Wittenauer, Chief Executive Officer" [ref=e102]
+            - generic [ref=e103]:
+              - paragraph [ref=e104]: Chief Executive Officer
+              - heading "Doug Wittenauer" [level=3] [ref=e105]
+              - paragraph
+              - list
+              - button "View Bio" [ref=e106] [cursor=pointer]
+          - strong [ref=e109]:
+            - img "Thomas Faloon, Chief Operating Officer" [ref=e110]
+            - generic [ref=e111]:
+              - paragraph [ref=e112]: Chief Operating Officer
+              - heading "Thomas Faloon" [level=3] [ref=e113]
+              - paragraph
+              - list
+              - button "View Bio" [ref=e114] [cursor=pointer]
+          - strong [ref=e117]:
+            - img "Janine Easton, Chief Financial Officer" [ref=e118]
+            - generic [ref=e119]:
+              - paragraph [ref=e120]: Chief Financial Officer
+              - heading "Janine Easton" [level=3] [ref=e121]
+              - paragraph
+              - list
+              - button "View Bio" [ref=e122] [cursor=pointer]
+          - strong [ref=e125]:
+            - img "Hemant Kumar, Chief Information Officer" [ref=e126]
+            - generic [ref=e127]:
+              - paragraph [ref=e128]: Chief Information Officer
+              - heading "Hemant Kumar" [level=3] [ref=e129]
+              - paragraph
+              - list
+              - button "View Bio" [ref=e130] [cursor=pointer]
+              - dialog [active] [ref=e263]:
+                - document [ref=e264]:
+                  - generic [ref=e265]:
+                    - generic [ref=e266]:
+                      - heading [level=2] [ref=e267]: Hemant Kumar
+                      - button [ref=e268] [cursor=pointer]: ×
+                    - paragraph [ref=e270]: As CIO, Hemant leads our technical vision. He ensures our technology supports strategic business goals while promoting team collaboration to keep our work closely aligned with client needs. Hemant brings a wealth of industry experience and a forward-thinking approach to technology. He has a proven track record of developing and optimizing solutions designed for success, including the creation, launch and operation of a cloud-based pharmacy claim adjudication platform. Additionally, he has extensive knowledge of HIPAA and HITECH standards, which will serve to further strengthen our organization's safety and security practices to safeguard sensitive data and enhance overall operational resilience. Moreover, his leadership style and his values align closely with our mission and our commitment to innovation and growth.
+        - text: Pharmacy Data Management, Inc. (PDMI), founded in Poland, Ohio, in 1984, provides technology and other specialized industry solutions for managing health through prescription drug programs for
+        - link "hospice organizations" [ref=e131] [cursor=pointer]:
+          - /url: /industry-solutions/hospice-ltc-services
+        - text: ","
+        - link "patient assistance programs" [ref=e132] [cursor=pointer]:
+          - /url: /industry-solutions/patient-assistance-programs-administrators
+        - text: ", 340B and drug manufacturer assistance programs, national and regional health plans, and Pharmacy Benefit Managers (PBMs), as well as various healthcare-related industries."
+        - paragraph
+        - paragraph [ref=e133]:
+          - text: We have a long-standing reputation for offering responsive, compassionate, and consistent customer service since 1984. Beyond that, our IT solutions and expertise in areas such as providing data management and technical support and offering
+          - link "340B program administration" [ref=e134] [cursor=pointer]:
+            - /url: /340b/340b
+          - text: is what sets us apart from others in the industry.
+        - heading "What else make us different?" [level=3] [ref=e135]
+        - paragraph [ref=e136]:
+          - strong [ref=e137]: Excellent Customer Service
+          - text: . For us, top-quality service is the heart of our business. Our professionals are empowered to be proactive and hands-on with client care to ensure timely, detail-oriented, and intuitive service.
+        - paragraph [ref=e138]:
+          - strong [ref=e139]: Independence
+          - text: . PDMI is a privately held company. We work for our clients and their patients – not shareholders.
+        - paragraph [ref=e140]:
+          - strong [ref=e141]: No Conflicts of Interest.
+          - text: We're invested in our client partnerships, not those with drug manufacturers, wholesalers, pharmacies, or any other third-party entities.
+        - paragraph [ref=e142]:
+          - strong [ref=e143]: Data Ownership
+          - text: . “It's your data – you own it.” That’s a contractual obligation we honor for all of our clients. Access to data is a client right … and must.
+        - paragraph [ref=e144]:
+          - strong [ref=e145]: Flexibility
+          - text: . PDMI provides our suite of services a la carte. All of our clients are free to choose the PDMI services that fit their specific business model. Each client tailors their own private service package based on need.
+        - paragraph [ref=e146]: At the end of the day, what you need is someone assisting you and your team as an equal and active co-worker, helping find the best future for you, your patients, and your clients.
+        - paragraph [ref=e147]: "We believe our valued clients deserve a partner who is:"
+        - list [ref=e148]:
+          - listitem [ref=e149]: Experienced in the PBM Industry
+          - listitem [ref=e150]: Exceptional in Customer Service
+          - listitem [ref=e151]: Proficient in Proprietary Systems/IT Solutions
+        - paragraph [ref=e152]: And for 40 years, that’s precisely who we are.
+        - paragraph [ref=e153]: At PDMI, we help by leading through experience.
+        - paragraph [ref=e154]:
+          - strong [ref=e155]: Innovative Ideas. Better Lives.
+    - contentinfo [ref=e156]:
+      - generic [ref=e159]:
+        - link "PDMI. Innovative Ideas. Better Lives. - home" [ref=e161] [cursor=pointer]:
+          - /url: /
+          - img "PDMI. Innovative Ideas. Better Lives. - home" [ref=e162]
+        - generic [ref=e165]:
+          - paragraph [ref=e166]: Our Location
+          - paragraph [ref=e167]:
+            - text: 8530 Crossroads Drive
+            - text: Poland, OH 44514
+        - generic [ref=e170]:
+          - paragraph [ref=e171]: Pharmacy Support
+          - paragraph [ref=e172]:
+            - link "(800) 767-4226" [ref=e173] [cursor=pointer]:
+              - /url: tel:800-767-4226
+          - paragraph [ref=e174]: Sales
+          - paragraph [ref=e175]:
+            - link "(330) 859-7364" [ref=e176] [cursor=pointer]:
+              - /url: tel:330-859-7364
+        - generic [ref=e179]:
+          - link " LinkedIn" [ref=e180] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/pharmacy-data-management-inc--pdmi-
+            - generic [ref=e181]: 
+            - generic [ref=e182]: LinkedIn
+          - link " Facebook" [ref=e183] [cursor=pointer]:
+            - /url: https://www.facebook.com/PharmacyDataManagementInc
+            - generic [ref=e184]: 
+            - generic [ref=e185]: Facebook
+          - link "Best Employers in Ohio 2024 - Crain's Cleveland Business" [ref=e186] [cursor=pointer]:
+            - /url: /resources/press-releases/2024/08/29/PDMI-and-IDMI-Recognized-as-2024-Best-Employers-in-Ohio
+            - img "Best Employers in Ohio 2024 - Crain's Cleveland Business" [ref=e187]
+      - list [ref=e190]:
+        - listitem [ref=e191]:
+          - link "Home" [ref=e192] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=e193]:
+          - link "Primary Services" [ref=e194] [cursor=pointer]:
+            - /url: /primary-services
+        - listitem [ref=e195]:
+          - link "340B" [ref=e196] [cursor=pointer]:
+            - /url: /340b
+        - listitem [ref=e197]:
+          - link "Industry Solutions" [ref=e198] [cursor=pointer]:
+            - /url: /industry-solutions
+        - listitem [ref=e199]:
+          - link "About PDMI" [ref=e200] [cursor=pointer]:
+            - /url: /about-pdmi
+        - listitem [ref=e201]:
+          - link "Resources" [ref=e202] [cursor=pointer]:
+            - /url: /resources
+        - listitem [ref=e203]:
+          - link "Contact Us" [ref=e204] [cursor=pointer]:
+            - /url: /contact-us
+  - iframe [ref=e205]:
+    

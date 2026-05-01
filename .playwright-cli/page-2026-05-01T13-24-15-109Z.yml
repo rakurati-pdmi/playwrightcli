@@ -1,0 +1,171 @@
+- generic [active] [ref=e1]:
+  - dialog "This website uses cookies" [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e5]:
+        - img "logo" [ref=e7]
+        - link "Cookiebot by Usercentrics - opens in a new window" [ref=e8] [cursor=pointer]:
+          - /url: https://www.cookiebot.com/en/what-is-behind-powered-by-cookiebot/?utm_source=banner_cb&utm_medium=referral&utm_content=v2
+          - img [ref=e9]
+      - tabpanel "Consent" [ref=e36]:
+        - generic [ref=e38]:
+          - heading "This website uses cookies" [level=2] [ref=e39]
+          - generic [ref=e40]: We use cookies to personalise content and ads, to provide social media features and to analyse our traffic. We also share information about your use of our site with our social media, advertising and analytics partners who may combine it with other information that you’ve provided to them or that they’ve collected from your use of their services.
+        - link "Show details" [ref=e43] [cursor=pointer]:
+          - /url: "#"
+      - generic [ref=e47]:
+        - button "Allow all" [ref=e48] [cursor=pointer]
+        - button "Deny" [ref=e49] [cursor=pointer]
+      - button "Close banner" [ref=e50] [cursor=pointer]:
+        - img [ref=e51]
+  - generic [ref=e53]:
+    - banner [ref=e54]:
+      - generic [ref=e56]:
+        - generic [ref=e57]:
+          - generic:
+            - link " LinkedIn" [ref=e58] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/pharmacy-data-management-inc--pdmi-
+              - generic [ref=e59]: 
+              - generic [ref=e60]: LinkedIn
+            - link " Facebook" [ref=e61] [cursor=pointer]:
+              - /url: https://www.facebook.com/PharmacyDataManagementInc
+              - generic [ref=e62]: 
+              - generic [ref=e63]: Facebook
+            - list [ref=e64]:
+              - listitem [ref=e65]:
+                - link "Sign In" [ref=e66] [cursor=pointer]:
+                  - /url: https://clientresources.pdmi.com/login.aspx?ReturnUrl=%2fdefault.aspx&_ga=2.236303745.1052755649.1606254858-1605218068.1592833504
+              - listitem [ref=e67]:
+                - link "Network Pharmacy Support" [ref=e68] [cursor=pointer]:
+                  - /url: /resources/network-pharmacy-support
+        - button " Search" [ref=e69] [cursor=pointer]:
+          - generic [ref=e70]: 
+          - generic [ref=e71]: Search
+      - navigation "Main" [ref=e74]:
+        - link "PDMI. Innovative Ideas. Better Lives. - home" [ref=e76] [cursor=pointer]:
+          - /url: /
+          - img "PDMI. Innovative Ideas. Better Lives. - home" [ref=e77]
+        - list [ref=e79]:
+          - listitem [ref=e80]:
+            - link "Primary Services" [ref=e81] [cursor=pointer]:
+              - /url: /primary-services
+          - listitem [ref=e82]:
+            - link "340B" [ref=e83] [cursor=pointer]:
+              - /url: /340b
+          - listitem [ref=e84]:
+            - link "Industry Solutions" [ref=e85] [cursor=pointer]:
+              - /url: /industry-solutions
+          - listitem [ref=e86]:
+            - link "About PDMI" [ref=e87] [cursor=pointer]:
+              - /url: /about-pdmi
+          - listitem [ref=e88]:
+            - link "Resources" [ref=e89] [cursor=pointer]:
+              - /url: /resources
+          - listitem [ref=e90]:
+            - link "Contact Us" [ref=e91] [cursor=pointer]:
+              - /url: /contact-us
+    - complementary [ref=e92]:
+      - generic [ref=e94]:
+        - listbox [ref=e95]:
+          - link "slide-img" [ref=e97] [cursor=pointer]:
+            - /url: https://pdmi.com/about-pdmi/Upcoming-Events
+            - img "slide-img" [ref=e98]
+        - list [ref=e99]:
+          - listitem [ref=e100] [cursor=pointer]
+          - listitem [ref=e101] [cursor=pointer]
+          - listitem [ref=e102] [cursor=pointer]
+          - listitem [ref=e103] [cursor=pointer]
+          - listitem [ref=e104] [cursor=pointer]
+    - main [ref=e105]:
+      - generic [ref=e108]:
+        - heading "Pharmacy Data Processing & Administration" [level=1] [ref=e109]
+        - generic [ref=e111]:
+          - generic [ref=e112]:
+            - paragraph [ref=e113]:
+              - text: PDMI offers transparent, pass-through pharmacy processing and other services for private label Pharmacy Benefit Managers (PBMs), vertically integrated health plans and hospital systems.
+              - text: Our clients are empowered to choose only those in-house services which best meet their needs. We remain independent of wholesalers, mail order pharmacies, and specialty pharmacies – this means there are no hidden agendas, added fees or other unnecessary burdens placed on your bottom line. PDMI is committed to providing data ownership and accessibility. It is your data, and we believe you deserve access to it 24/7.
+            - list [ref=e114]:
+              - listitem [ref=e115]:
+                - text: ✔
+                - link "340B Administration" [ref=e116] [cursor=pointer]:
+                  - /url: /340b/340b
+              - listitem [ref=e117]:
+                - text: ✔
+                - link "Commercial Health Plans" [ref=e118] [cursor=pointer]:
+                  - /url: /industry-solutions/commercial-health-plans
+              - listitem [ref=e119]:
+                - text: ✔
+                - link "Patient Assistance Programs" [ref=e120] [cursor=pointer]:
+                  - /url: /industry-solutions/patient-assistance-programs-administrators
+          - paragraph [ref=e122]:
+            - text: Since 1984, we have provided
+            - link "pharmacy data processing" [ref=e123] [cursor=pointer]:
+              - /url: /primary-services/claims-processing-adjudication
+            - text: and other flexible, scalable solutions to help our clients meet their business objectives.
+            - text: In addition to Pharmacy Benefit Administrative Services, we offer
+            - link "340B Administration" [ref=e124] [cursor=pointer]:
+              - /url: /340b/340b
+            - text: ", and unique solutions for"
+            - generic [ref=e125]:
+              - link "Commercial Health Plans" [ref=e126] [cursor=pointer]:
+                - /url: /industry-solutions/commercial-health-plans
+              - text: and
+              - link "Patient Assistance Programs" [ref=e127] [cursor=pointer]:
+                - /url: /industry-solutions/patient-assistance-programs-administrators
+              - text: .
+            - text: At the end of the day, we simply want to offer you the highest level of services to help ensure you and your clients the most efficient, effective solutions you deserve. We are committed to being the best partners we can be in achieving your best outcomes professionally and personally. We appreciate your trust in us; it’s a responsibility we take seriously at PDMI.
+            - text: Innovative Ideas. Better Lives.
+    - contentinfo [ref=e128]:
+      - generic [ref=e131]:
+        - link "PDMI. Innovative Ideas. Better Lives. - home" [ref=e133] [cursor=pointer]:
+          - /url: /
+          - img "PDMI. Innovative Ideas. Better Lives. - home" [ref=e134]
+        - generic [ref=e137]:
+          - paragraph [ref=e138]: Our Location
+          - paragraph [ref=e139]:
+            - text: 8530 Crossroads Drive
+            - text: Poland, OH 44514
+        - generic [ref=e142]:
+          - paragraph [ref=e143]: Pharmacy Support
+          - paragraph [ref=e144]:
+            - link "(800) 767-4226" [ref=e145] [cursor=pointer]:
+              - /url: tel:800-767-4226
+          - paragraph [ref=e146]: Sales
+          - paragraph [ref=e147]:
+            - link "(330) 859-7364" [ref=e148] [cursor=pointer]:
+              - /url: tel:330-859-7364
+        - generic [ref=e151]:
+          - link " LinkedIn" [ref=e152] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/pharmacy-data-management-inc--pdmi-
+            - generic [ref=e153]: 
+            - generic [ref=e154]: LinkedIn
+          - link " Facebook" [ref=e155] [cursor=pointer]:
+            - /url: https://www.facebook.com/PharmacyDataManagementInc
+            - generic [ref=e156]: 
+            - generic [ref=e157]: Facebook
+          - link "Best Employers in Ohio 2024 - Crain's Cleveland Business" [ref=e158] [cursor=pointer]:
+            - /url: /resources/press-releases/2024/08/29/PDMI-and-IDMI-Recognized-as-2024-Best-Employers-in-Ohio
+            - img "Best Employers in Ohio 2024 - Crain's Cleveland Business" [ref=e159]
+      - list [ref=e162]:
+        - listitem [ref=e163]:
+          - link "Home" [ref=e164] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=e165]:
+          - link "Primary Services" [ref=e166] [cursor=pointer]:
+            - /url: /primary-services
+        - listitem [ref=e167]:
+          - link "340B" [ref=e168] [cursor=pointer]:
+            - /url: /340b
+        - listitem [ref=e169]:
+          - link "Industry Solutions" [ref=e170] [cursor=pointer]:
+            - /url: /industry-solutions
+        - listitem [ref=e171]:
+          - link "About PDMI" [ref=e172] [cursor=pointer]:
+            - /url: /about-pdmi
+        - listitem [ref=e173]:
+          - link "Resources" [ref=e174] [cursor=pointer]:
+            - /url: /resources
+        - listitem [ref=e175]:
+          - link "Contact Us" [ref=e176] [cursor=pointer]:
+            - /url: /contact-us
+  - iframe [ref=e177]:
+    
